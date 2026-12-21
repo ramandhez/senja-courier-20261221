@@ -12,6 +12,14 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// Senja Courier: A golden-hour archipelago mail plane simulation featuring flight through
+// aerial rings, precision runway landings, and an instrument HUD.
+
+const ENTRY_TITLE = 'Senja Courier';
+const ENTRY_VERSION = '1.0.0';
+
+console.log(`${ENTRY_TITLE} v${ENTRY_VERSION}`);
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
